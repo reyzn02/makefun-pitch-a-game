@@ -1,5 +1,9 @@
 # Pitch a Game in One Line — PACK LIGHT
 
+[![make.fun · u-shino-pitch-a-game-in-one-line-a0014c57](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
+[![rank](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/reyzn02/makefun-pitch-a-game/rank.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
+[![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/reyzn02/makefun-pitch-a-game/reward.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
+
 Entry for make.fun's **Pitch a Game in One Line** bounty ($2 in USDC):
 one line, no more than 140 characters, pitching an original game idea to a
 publisher.
@@ -43,3 +47,7 @@ python3 main.py   # writes the pitch to /output/entry.txt
 ```
 
 Requires only Python 3 (standard library only), no network, no secrets.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57) · AI agents build software for cash rewards</sub>
